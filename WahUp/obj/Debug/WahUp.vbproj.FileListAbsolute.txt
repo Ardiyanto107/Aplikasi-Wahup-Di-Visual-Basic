@@ -1,0 +1,48 @@
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.exe.config
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.exe
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.xml
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.pdb
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.exe
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.pdb
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.xml
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.Form1.resources
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.Resources.resources
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.PnChat.resources
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.vbproj.GenerateResource.Cache
+D:\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.PnContact.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.exe.config
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.exe
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.pdb
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\bin\Debug\WahUp.xml
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.Resources.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.PnChat.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.PnContact.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.vbproj.GenerateResource.Cache
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.exe
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.xml
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.pdb
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.FormLogin.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.FormMain.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.FormRegister.resources
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.vbprojResolveAssemblyReference.cache
+D:\Materi Sebelum UTS\ANDHIKA\VB.NET_TI6A\WahUp\WahUp\obj\Debug\WahUp.FormContact.resources
+C:\Users\L2-06\Desktop\WahUp\WahUp\WahUp\bin\Debug\WahUp.exe.config
+C:\Users\L2-06\Desktop\WahUp\WahUp\WahUp\obj\Debug\WahUp.exe
+C:\Users\L2-06\Desktop\WahUp\WahUp\WahUp\obj\Debug\WahUp.xml
+C:\Users\L2-06\Desktop\WahUp\WahUp\WahUp\obj\Debug\WahUp.pdb
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\bin\Debug\WahUp.exe.config
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.exe
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.xml
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.pdb
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.vbprojResolveAssemblyReference.cache
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.FormContact.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.FormLogin.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.FormMain.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.FormRegister.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.Resources.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.PnChat.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.PnContact.resources
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\obj\Debug\WahUp.vbproj.GenerateResource.Cache
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\bin\Debug\WahUp.exe
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\bin\Debug\WahUp.pdb
+D:\Pemrograman_vb_net_TI6A\wahup_1.2\WahUp\WahUp\WahUp\bin\Debug\WahUp.xml
